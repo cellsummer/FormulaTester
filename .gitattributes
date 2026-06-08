@@ -1,0 +1,30 @@
+# Normalize all text files to LF in the repository; check out native line
+# endings in the working tree. This makes line endings repo-defined and
+# consistent across machines, regardless of each user's core.autocrlf.
+* text=auto
+
+# Source & data — stored as LF
+*.vb     text
+*.py     text
+*.cs     text
+*.vbproj text
+*.csproj text
+*.slnx   text
+*.json   text
+*.csv    text
+*.md     text
+*.vbfx   text
+
+# Windows-only scripts — keep CRLF in the working tree
+*.ps1    text eol=crlf
+*.cmd    text eol=crlf
+*.bat    text eol=crlf
+
+# Binary — never normalize (databases, archives, images)
+*.accdb  binary
+*.mdb    binary
+*.laccdb binary
+*.zip    binary
+*.png    binary
+*.jpg    binary
+*.dll    binary

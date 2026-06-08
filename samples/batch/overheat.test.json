@@ -1,0 +1,7 @@
+{
+  "formula": "../sample.vbfx",
+  "manifest": "../api.csv",
+  "inputs": { "MyInput": 3.0, "Temperature": 120, "Label": "Widget" },
+  "functions": { "Factor": [2.0] },
+  "expect": { "Result": 6.0, "Alarm": true }
+}

@@ -1,0 +1,22 @@
+{
+  "formula": "sample.vbfx",
+  "manifest": "api.csv",
+  "inputs": {
+    "MyInput": 3.0,
+    "Temperature": 120,
+    "Label": "Widget"
+  },
+  "functions": {
+    "Factor": [2.0, 2.5, 3.0],
+    "Scale": 1.0
+  },
+  "expect": {
+    "Result": 6.0,
+    "Alarm": true,
+    "Status": "OVERHEAT: Widget"
+  },
+  "options": {
+    "optionStrict": "Off",
+    "imports": ["System", "System.Math"]
+  }
+}

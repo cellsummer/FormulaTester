@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+_demo_ws/
+_x/
+workspace/

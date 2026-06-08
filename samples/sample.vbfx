@@ -1,0 +1,11 @@
+' Sample formula: uses inputs (MyInput, Temperature, Label),
+' a mocked function (Factor), and writes outputs (Result, Alarm, Status).
+Result = MyInput * Factor()
+
+If Temperature > 100 Then
+    Alarm = True
+    Status = "OVERHEAT: " & Label
+Else
+    Alarm = False
+    Status = "OK: " & Label
+End If

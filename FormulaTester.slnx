@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FormulaTester.Cli/FormulaTester.Cli.vbproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FormulaTester.Tests/FormulaTester.Tests.vbproj" />
+  </Folder>
+</Solution>

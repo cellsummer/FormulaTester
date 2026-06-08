@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- Windows-targeted: the Access (.accdb) export/commit uses the Windows-only ACE OLEDB provider. -->
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>FormulaTester</RootNamespace>
+    <AssemblyName>formulatest</AssemblyName>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+
+    <!-- Packaged as a global/local dotnet tool: `dotnet tool install` -> `formulatest` -->
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>formulatest</ToolCommandName>
+    <PackageId>FormulaTester</PackageId>
+    <Version>0.1.0</Version>
+    <Description>Standalone tester for VB.NET formula code: wraps, mocks, compiles and runs a formula against a CSV manifest and JSON test config.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.VisualBasic" Version="4.14.0" />
+    <!-- Access (.accdb/.mdb) I/O via the ACE OLEDB provider. Windows-only at runtime. -->
+    <PackageReference Include="System.Data.OleDb" Version="9.0.0" />
+  </ItemGroup>
+
+</Project>

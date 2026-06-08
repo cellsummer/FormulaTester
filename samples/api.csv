@@ -1,0 +1,11 @@
+kind,name,type,params
+input,MyInput,Double,
+input,Temperature,Double,
+input,Label,String,
+output,Result,Double,
+output,Alarm,Boolean,
+output,Status,String,
+function,Factor,Double,
+function,Scale,Double,value:Double
+sub,RunProcess,,path:String
+sub,SendAlert,,message:String|level:Integer

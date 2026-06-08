@@ -1,0 +1,52 @@
+# ---- .NET ----
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.userprefs
+project.lock.json
+artifacts/
+nupkg/
+*.nupkg
+
+# NuGet
+packages/
+.nuget/
+
+# ---- IDEs / editors ----
+.vs/
+.vscode/
+.idea/
+*.swp
+*~
+
+# ---- Python (orchestrator) ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Orchestrator working output ----
+orchestrator/workspace/
+orchestrator/_demo_ws/
+orchestrator/_x/
+records.json
+
+# ---- Access database artifacts (never commit DBs or backups) ----
+*.accdb
+*.mdb
+*.laccdb
+*.bak_*
+
+# ---- OS ----
+Thumbs.db
+Desktop.ini
+.DS_Store

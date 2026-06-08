@@ -1,0 +1,7 @@
+{
+  "formula": "../discount.vbfx",
+  "manifest": "../api.csv",
+  "inputs": { "MyInput": 50 },
+  "functions": { "Factor": [0.9] },
+  "expect": { "Result": 45.0, "Status": "discounted" }
+}

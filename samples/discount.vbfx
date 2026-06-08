@@ -1,0 +1,3 @@
+' A second formula in the library: applies a mocked discount Factor to MyInput.
+Result = MyInput * Factor()
+Status = "discounted"

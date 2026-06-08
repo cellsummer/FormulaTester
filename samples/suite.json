@@ -1,0 +1,36 @@
+{
+  "manifest": "api.csv",
+  "defaults": {
+    "inputs":    { "MyInput": 1.0, "Temperature": 20, "Label": "Widget" },
+    "functions": { "Factor": [1.0], "Scale": 1.0 }
+  },
+  "tests": [
+    {
+      "name": "overheat path",
+      "formula": "sample.vbfx",
+      "inputs":  { "Temperature": 120 },
+      "functions": { "Factor": [2.0] },
+      "expect":  { "Result": 2.0, "Alarm": true, "Status": "OVERHEAT: Widget" }
+    },
+    {
+      "name": "normal path",
+      "formula": "sample.vbfx",
+      "inputs":  { "Temperature": 20 },
+      "expect":  { "Alarm": false, "Status": "OK: Widget" }
+    },
+    {
+      "name": "discount formula",
+      "formula": "discount.vbfx",
+      "inputs":  { "MyInput": 50 },
+      "functions": { "Factor": [0.9] },
+      "expect":  { "Result": 45.0, "Status": "discounted" }
+    },
+    {
+      "name": "intentionally wrong",
+      "formula": "discount.vbfx",
+      "inputs":  { "MyInput": 50 },
+      "functions": { "Factor": [0.9] },
+      "expect":  { "Result": 999.0 }
+    }
+  ]
+}

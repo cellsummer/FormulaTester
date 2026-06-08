@@ -1,0 +1,9 @@
+' This formula's "output" is a side effect: it triggers external processes.
+Result = MyInput * Factor()
+
+If Temperature > 100 Then
+    SendAlert("Overheating: " & Label, 2)
+    RunProcess("shutdown.bat")
+Else
+    RunProcess("normal.bat")
+End If

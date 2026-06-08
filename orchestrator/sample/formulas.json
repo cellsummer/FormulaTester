@@ -1,0 +1,20 @@
+{
+  "formulas": [
+    {
+      "id": "101",
+      "name": "overheat_check",
+      "metadata": { "category": "safety" },
+      "inputs": ["MyInput", "Temperature", "Label"],
+      "outputs": ["Result", "Alarm", "Status"],
+      "script": "Result = MyInput * Factor()\nIf Temperature > 100 Then\n    Alarm = True\n    Status = \"OVERHEAT: \" & Label\nEnd If\n"
+    },
+    {
+      "id": "102",
+      "name": "apply_discount",
+      "metadata": { "category": "pricing" },
+      "inputs": ["MyInput"],
+      "outputs": ["Result", "Status"],
+      "script": "Result = MyInput * Factor()\nStatus = \"discounted\"\n"
+    }
+  ]
+}

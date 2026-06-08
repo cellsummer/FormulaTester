@@ -1,0 +1,12 @@
+{
+  "formula": "trigger.vbfx",
+  "manifest": "api.csv",
+  "inputs": {
+    "MyInput": 3.0,
+    "Temperature": 120,
+    "Label": "Widget"
+  },
+  "functions": {
+    "Factor": [2.0]
+  }
+}
